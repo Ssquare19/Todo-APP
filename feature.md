@@ -1,1 +1,1 @@
-This is a feature branch.
+This is a pull request for features.
